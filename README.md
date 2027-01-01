@@ -8,7 +8,7 @@
 |---|---|---|---|
 | `ladybird-quick-history` | **右上角历史记录扩展（Quick History）**：点击工具栏蓝色时钟图标一键查看、实时搜索、删除浏览历史，自适应浅色/深色主题 | 有（时钟） | MIT（原创） |
 | `ladybird-zh-cn` | **内置页面无侵入简体中文汉化包**：覆盖 `about:settings`、`about:extensions`、`about:history`、`about:bookmarks`、`about:downloads`、`about:support` 等 12 个内置页面（410 条词典 + 动态模板），更新后双击 `apply-zh.bat` 1 秒重挂 | 无 | MIT（原创） |
-| `ladybird-bili-clean` | **B站反拦截横幅与灰底广告占位清理扩展**：隐藏 B站顶部反广告拦截黄条及信息流中被拦截后残留的灰底广告占位卡片，不影响无限滚动与正常视频 | 无 | MIT（原创） |
+| `ladybird-bili-clean` | **B站反拦截横幅与灰底广告占位清理扩展**：隐藏 B站顶部反广告拦截黄条及信息流中被拦截后残留的灰底广告占位卡片 | 无 | MIT（原创） |
 | `translater-ladybird` | **划词翻译扩展（Ladybird 适配版）**：基于开源项目 [chergav/translater](https://github.com/chergav/translater) v2.8.1 适配 Ladybird MV3 扩展规范（`background.scripts` + `browser_specific_settings.gecko.id`） | 有（翻译） | MIT（保留原版权） |
 
 ## 安装说明
