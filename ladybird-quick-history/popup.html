@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light dark" />
+  <title>历史记录</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="搜索历史记录…" autocomplete="off" autofocus />
+    </div>
+  </header>
+
+  <main id="list" class="list" role="list"></main>
+  <div id="empty" class="empty hidden">没有找到匹配的历史记录</div>
+  <div id="error" class="error hidden"></div>
+
+  <footer class="footer">
+    <span id="count" class="count">加载中…</span>
+    <span class="hint">完整历史：Ctrl+H</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

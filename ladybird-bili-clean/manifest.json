@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Bilibili Ad Placeholder Cleaner",
+  "version": "1.0.4",
+  "description": "隐藏 B站反广告拦截横幅及信息流灰底广告占位卡片（无工具栏图标）",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.bilibili.com/*"
+      ],
+      "css": [
+        "clean.css"
+      ],
+      "js": [
+        "clean.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bili-clean@ladybird.local"
+    }
+  }
+}

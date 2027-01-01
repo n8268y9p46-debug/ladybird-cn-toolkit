@@ -1,0 +1,23 @@
+/* Bilibili anti-adblock banner & ad placeholder cards */
+.adblock-tips,
+.ad-tip,
+.ad-report,
+.bili-video-card__info--ad,
+.feed-card:has(.bili-video-card__info--ad),
+.bili-feed-card:has(.bili-video-card__info--ad),
+.bili-video-card:has(.bili-video-card__info--ad),
+.feed-card:has(a[data-target-url]),
+.bili-feed-card:has(a[data-target-url]),
+.bili-video-card:has(a[data-target-url]),
+.feed-card:has(a[href*="cm.bilibili.com"]),
+.bili-feed-card:has(a[href*="cm.bilibili.com"]),
+.bili-video-card:has(a[href*="cm.bilibili.com"]),
+.feed-card:has(.bili-video-card__wrap > a[href^="http"]:not([href*=".bilibili.com/"])),
+.bili-feed-card:has(.bili-video-card__wrap > a[href^="http"]:not([href*=".bilibili.com/"])),
+.bili-video-card:has(.bili-video-card__wrap > a[href^="http"]:not([href*=".bilibili.com/"])),
+.feed-card:has(.ad-report),
+.bili-feed-card:has(.ad-report),
+.bili-video-card:has(.ad-report),
+.bili-clean-hidden {
+  display: none !important;
+}
